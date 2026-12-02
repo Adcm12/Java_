@@ -16,15 +16,15 @@ Documentar minha evolução técnica por meio de código limpo, exercícios reso
 
 ## 🗺️ Roteiro de Estudos (Roadmap de Conteúdos)
 
-| Módulo | Tema Principal | Status | Pasta |
-| :--- | :--- | :---: | :--- |
-| **01** | **Programação Orientada a Objetos (POO)** — Classes, 4 pilares, palavras reservadas, SOLID básico | 🔄 Em andamento | [`/01-poo`](./01-poo) |
-| **02** | **Coleções, Exceções e Java Moderno** — `List`, `Set`, `Map`, Streams, Lambdas, `Optional` | ⏳ Pendente | [`/02-colecoes-excecoes`](./02-colecoes-excecoes) |
-| **03** | **Banco de Dados Relacional e SQL** — Modelagem ER, Normalização (1FN–3FN), JOINs, ACID, JDBC | ⏳ Pendente | [`/03-banco-de-dados`](./03-banco-de-dados) |
-| **04** | **Arquitetura, UML e Padrões de Projeto** — Requisitos, UML, SOLID, GoF (Strategy, Factory, DAO, etc.) | ⏳ Pendente | [`/04-arquitetura-padroes`](./04-arquitetura-padroes) |
-| **05** | **Desenvolvimento Web e APIs com Spring Boot** — HTTP/REST, Arquitetura em 4 camadas, JPA, DTOs, Security | ⏳ Pendente | [`/05-spring-boot-apis`](./05-spring-boot-apis) |
+| Módulo | Tema Principal | Status | Pasta                                                     |
+| :--- | :--- | :---: |:----------------------------------------------------------|
+| **01** | **Programação Orientada a Objetos (POO)** — Classes, 4 pilares, palavras reservadas, SOLID básico | 🔄 Em andamento | [`/01-POO`](./01-POO)                                     |
+| **02** | **Coleções, Exceções e Java Moderno** — `List`, `Set`, `Map`, Streams, Lambdas, `Optional` | ⏳ Pendente | [`/02-colecoes-excecoes`](./02-colecoes-excecoes)         |
+| **03** | **Banco de Dados Relacional e SQL** — Modelagem ER, Normalização (1FN–3FN), JOINs, ACID, JDBC | ⏳ Pendente | [`/03-banco-de-dados`](./03-banco-de-dados)               |
+| **04** | **Arquitetura, UML e Padrões de Projeto** — Requisitos, UML, SOLID, GoF (Strategy, Factory, DAO, etc.) | ⏳ Pendente | [`/04-arquitetura-padroes`](./04-arquitetura-padroes)     |
+| **05** | **Desenvolvimento Web e APIs com Spring Boot** — HTTP/REST, Arquitetura em 4 camadas, JPA, DTOs, Security | ⏳ Pendente | [`/05-spring-boot-apis`](./05-spring-boot-apis)           |
 | **06** | **Sistemas Distribuídos e Microsserviços** — Concorrência, Docker, RabbitMQ, SAGA, CQRS, Observabilidade | ⏳ Pendente | [`/06-sistemas-distribuidos`](./06-sistemas-distribuidos) |
-| **07** | **Projeto Integrador Final ("FastMarket")** — Plataforma End-to-End unindo todos os módulos | ⏳ Pendente | [`/07-projeto-fastmarket`](./07-projeto-fastmarket) |
+| **07** | **Projeto Integrador Final ("FastMarket")** — Plataforma End-to-End unindo todos os módulos | ⏳ Pendente | [`/07-projeto-fastmarket`](./07-projeto-fastmarket)       |
 
 ---
 
