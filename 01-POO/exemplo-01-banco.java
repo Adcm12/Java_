@@ -1,19 +1,18 @@
 // Exceçao de dominio perzonalizada
-public class SaldoInsuficienteException extends RunTimeExceptios{
-    public  SaldoInsuficienteException(String mensagem){
+class SaldoInsuficienteException extends RuntimeException {
+    public SaldoInsuficienteException(String mensagem) {
         super(mensagem);
     }
 }
 
-//Classe base abstrata: não pode ser instanciada diretamente com 'new'
-public abstract class ContaBancaria {
+// Classe base abstrata: não pode ser instanciada diretamente com 'new'
+abstract class ContaBancaria {
     private final String numero;
     private final String titular;
     protected double saldo; // Visivel apenas para a classe, pacote e subclasse
 
     public ContaBancaria(String numero, String titular, double saldoInicial) {
-
-        if (saldoInicial < 0 ) {
+        if (saldoInicial < 0) {
             throw new IllegalArgumentException("Saldo inicial não pode ser negativo");
         }
 
@@ -22,25 +21,24 @@ public abstract class ContaBancaria {
         this.saldo = saldoInicial;
     }
 
-    //Metodo 'final' impede que subclasses burlem a validação padrão de deposito
-
-    public final void depositar (double valor) {
+    // Metodo 'final' impede que subclasses burlem a validação padrão de deposito
+    public final void depositar(double valor) {
         if (valor <= 0) {
-            throw  new IllegalArgumentException("Valor de depósito deve ser positivo");
+            throw new IllegalArgumentException("Valor de depósito deve ser positivo");
         }
         this.saldo += valor;
     }
 
     // Metodo abstracto: cada tipo de conta define sua propia regra de saque
+    public abstract void sacar(double valor);
 
-    public double getSaldo() {return this.saldo;}
-    public String getTitular() {return this.titular;}
-    public String getNumero() {return this.numero;}
+    public double getSaldo() { return this.saldo; }
+    public String getTitular() { return this.titular; }
+    public String getNumero() { return this.numero; }
 }
 
- // Subclasse 1: Conta Corrente com limite de cheque especial
-
-public class ContaCorrente extends ContaBancaria {
+// Subclasse 1: Conta Corrente com limite de cheque especial
+class ContaCorrente extends ContaBancaria {
     private final double limiteChequeEspecial;
 
     public ContaCorrente(String numero, String titular, double saldoInicial, double limite) {
@@ -49,12 +47,11 @@ public class ContaCorrente extends ContaBancaria {
     }
 
     @Override
-    public void sacar (double valor){
-        if (valor <= 0) throw new IllegalArgumentException ("Valor inválido");
+    public void sacar(double valor) {
+        if (valor <= 0) throw new IllegalArgumentException("Valor inválido");
         if (valor > (this.saldo + this.limiteChequeEspecial)) {
-            throw  new SaloInsuficienteException ("Limite excedido na Conta Corrente");
+            throw new SaldoInsuficienteException("Limite excedido na Conta Corrente");
         }
         this.saldo -= valor;
     }
 }
-
