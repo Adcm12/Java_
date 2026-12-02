@@ -32,7 +32,7 @@ Documentar minha evolução técnica por meio de código limpo, exercícios reso
 
 ```text
 praticas-java-engenharia/
-├── 01-poo/
+├── 01-POO/
 │   ├── README.md                  # Guia completo de POO, palavras-chave e tipos de classes
 │   ├── exemplo-01-banco/          # Encapsulamento, abstract, protected, super
 │   ├── exemplo-02-checkout/       # Interfaces, implements, default, polimorfismo
