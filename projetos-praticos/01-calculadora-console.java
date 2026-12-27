@@ -3,41 +3,41 @@ import java.util.Scanner;
 
 public class Calculadora {
 
-    // Operaciones: cada uma e um metodo
+    // Operações: cada uma é um método
     // Soma
-    static double sumar (double a, double b) {
+    static double somar(double a, double b) {
 
         return a + b;
     }
 
     // Subtração
-    static double subtracao(double a, double b){
+    static double subtracao(double a, double b) {
 
         return a - b;
     }
 
     // Multiplicar
-    static double multiplicar (double a, double b){
+    static double multiplicar(double a, double b) {
 
         return a * b;
     }
 
     // Dividir
-    static double dividir (double a, double b) {
+    static double dividir(double a, double b) {
 
         if (b == 0) {
 
-            throw  new ArithmeticException("Não pode dividir um numero entre 0");
+            throw new ArithmeticException("Não pode dividir um número por 0");
         }
         return a / b;
     }
 
-    // Potencia
-    static double potencia (double base, double exponente) {
-        return Math.pow(base, exponente);
+    // Potência
+    static double potencia(double base, double expoente) {
+        return Math.pow(base, expoente);
     }
 
-    static boolean esPar(int numero) {
+    static boolean ehPar(int numero) {
 
         return numero % 2 == 0;
     }
@@ -48,44 +48,44 @@ public class Calculadora {
             
             ===== CALCULADORA JAVA =====
             1. Somar
-            2. Substrair
+            2. Subtrair
             3. Multiplicar
             4. Dividir
-            5. Potencia
-            6. É par ou impar?
+            5. Potência
+            6. É par ou ímpar?
             0. Sair""");
     }
 
-    static double leerNumero(Scanner teclado, String mensaje) {
+    static double lerNumero(Scanner teclado, String mensagem) {
 
         while (true) {
-            System.out.print(mensaje);
+            System.out.print(mensagem);
             try {
                 return teclado.nextDouble();
             } catch (InputMismatchException e) {
-                System.out.println("Isso não e um numero valido!!!");
+                System.out.println("Isso não é um número válido!!!");
                 teclado.next();
             }
         }
     }
 
-    public static  void main(String[] args) {
+    public static void main(String[] args) {
         Scanner teclado = new Scanner(System.in);
-        int opcion;
-        int operaciones = 0;
+        int opcao;
+        int operacoes = 0;
 
         do {
             mostrarMenu();
-            opcion = (int) leerNumero(teclado, "Escolhe uma opcão: ");
+            opcao = (int) lerNumero(teclado, "Escolha uma opção: ");
 
-            if (opcion >= 1 && opcion <= 5) {
+            if (opcao >= 1 && opcao <= 5) {
 
-                double a = leerNumero(teclado, "Primeiro numero: ");
-                double b = leerNumero(teclado, "Segundo numero: ");
+                double a = lerNumero(teclado, "Primeiro número: ");
+                double b = lerNumero(teclado, "Segundo número: ");
 
                 try {
-                    double resultado = switch (opcion) {
-                        case 1 -> sumar(a, b);
+                    double resultado = switch (opcao) {
+                        case 1 -> somar(a, b);
                         case 2 -> subtracao(a, b);
                         case 3 -> multiplicar(a, b);
                         case 4 -> dividir(a, b);
@@ -93,22 +93,22 @@ public class Calculadora {
                     };
 
                     System.out.printf("Resultado:  %.2f%n", resultado);
-                    operaciones++;
+                    operacoes++;
                 } catch (ArithmeticException e) {
-                    System.out.println("Error: " + e.getMessage());
+                    System.out.println("Erro: " + e.getMessage());
                 }
-            } else if (opcion == 6) {
-                int n = (int) leerNumero(teclado, "Escribe un numero entero: ");
-                System.out.println(esPar(n) ? "Es PAR" : "Es IMPAR");
-                operaciones++;
+            } else if (opcao == 6) {
+                int n = (int) lerNumero(teclado, "Digite um número inteiro: ");
+                System.out.println(ehPar(n) ? "É PAR" : "É ÍMPAR");
+                operacoes++;
 
-            } else if (opcion != 0) {
-                System.out.println("Opção invalida, Escolhe um numero entre 0 e 6.");
+            } else if (opcao != 0) {
+                System.out.println("Opção inválida. Escolha um número entre 0 e 6.");
             }
-        } while (opcion != 0);
-            System.out.println("Operaciones feitas: " + operaciones);
-            System.out.println("Hasta pronto");
-            teclado.close();
+        } while (opcao != 0);
+        System.out.println("Operações feitas: " + operacoes);
+        System.out.println("Até logo!");
+        teclado.close();
 
     }
 

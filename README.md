@@ -35,7 +35,7 @@ Os projetos **01 a 09** (Java Core em console) ficam centralizados na pasta [`/p
 | # | Projeto | Principais Conceitos | Nível |   Status   | Pasta / Repositório |
 | :-: | :--- | :--- | :---: |:----------:| :--- |
 | **01** | **Calculadora de Console** | `Scanner`, métodos, `switch`, `do-while`, `try/catch` | Básico | ✅ Acabado  | [`/01-calculadora-console`](./projetos-praticos/01-calculadora-console) |
-| **02** | **Adivinha o Número** | Arrays, `while`, `Math.random`, `String` | Básico | ⏳ Pendente | [`/02-adivinha-numero`](./projetos-praticos/02-adivinha-numero) |
+| **02** | **Adivinha o Número** | Arrays, `while`, `Math.random`, `String` | Básico | ⏳ Pendente | [`/02-adivinha-numero`](projetos-praticos/02-adivinha-numero.java) |
 | **03** | **Agenda de Contatos** | POO, encapsulamento, `ArrayList`, `Optional`, `equals/hashCode` | Intermediário | ⏳ Pendente | [`/03-agenda-contatos`](./projetos-praticos/03-agenda-contatos) |
 | **04** | **Mini Banco** | Herança, `abstract`, polimorfismo, `BigDecimal`, `record`, exceções | Avançado | ⏳ Pendente | [`/04-mini-banco`](./projetos-praticos/04-mini-banco) |
 | **05** | **Mini Loja** | `enum` com dados, lambdas (Strategy), `Map`, `streams`, centavos (`long`) | Avançado | ⏳ Pendente | [`/05-mini-loja`](./projetos-praticos/05-mini-loja) |
