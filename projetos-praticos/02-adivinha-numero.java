@@ -1,7 +1,5 @@
 import java.util.Scanner;
-
 public class AdivinhaONumero {
-
     static int escolherMaximo(int nivel) {
         return switch (nivel) {
             case 1 -> 10;
@@ -9,7 +7,6 @@ public class AdivinhaONumero {
             default -> 100;
         };
     }
-
     static int escolherTentativas(int nivel) {
         return switch (nivel) {
             case 1 -> 4;
@@ -17,7 +14,6 @@ public class AdivinhaONumero {
             default -> 10;
         };
     }
-
     static String darDica(int tentativa, int segredo, int maximo) {
         String direcao = (tentativa < segredo) ? "Mais ALTO" : "Mais BAIXO";
         int distancia = Math.abs(tentativa - segredo);
@@ -32,7 +28,6 @@ public class AdivinhaONumero {
         }
         return direcao + "  " + temperatura;
     }
-
     static void mostrarHistorico(int[] historico, int quantidade) {
         System.out.print("Suas tentativas: ");
         for (int i = 0; i < quantidade; i++) {
@@ -40,7 +35,6 @@ public class AdivinhaONumero {
         }
         System.out.println();
     }
-
     static String classificar(int usados, int permitidos) {
         double porcentagem = (double) usados / permitidos;
         if (porcentagem <= 0.4) {
@@ -51,7 +45,6 @@ public class AdivinhaONumero {
             return "NO LIMITE!";
         }
     }
-
     public static void main(String[] args) {
         Scanner teclado = new Scanner(System.in);
 
@@ -76,7 +69,6 @@ public class AdivinhaONumero {
                 nivel = 2;
                 System.out.println("Nível inválido, será usado o Médio.");
             }
-
             int maximo = escolherMaximo(nivel);
             int permitidos = escolherTentativas(nivel);
             int segredo = (int) (Math.random() * maximo) + 1;
@@ -99,7 +91,6 @@ public class AdivinhaONumero {
                     System.out.println(darDica(tentativa, segredo, maximo));
                 }
             }
-
             partidas++;
             if (acertou) {
                 vitorias++;
@@ -115,9 +106,9 @@ public class AdivinhaONumero {
                 System.out.println("Você perdeu. O número era " + segredo + ".");
             }
             mostrarHistorico(historico, usados);
-
             System.out.print("Jogar de novo? (s/n): ");
             outraVez = teclado.next();
+
         } while (outraVez.equalsIgnoreCase("s"));
 
         System.out.println();
